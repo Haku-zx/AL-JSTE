@@ -163,4 +163,3 @@ If you find this repository useful in your research, please cite the correspondi
 
 Part of this implementation is adapted and reorganized from publicly available traffic forecasting baselines. We thank the open-source community for providing benchmark implementations and processed datasets.
 
-```
